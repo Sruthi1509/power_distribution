@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Add Meter Reader</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f7ff;
+            text-align: center;
+        }
+
+        form {
+            background: white;
+            padding: 25px;
+            width: 300px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px #ccc;
+        }
+
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button,
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Add Meter Reader</h2>
+
+    <form method="POST" action="insert_meter_reader.php">
+
+        Reader ID:
+        <input type="number" name="reader_id" required><br>
+
+        Fname:
+        <input type="text" name="fname" required><br>
+
+        Mname:
+        <input type="text" name="mname"><br>
+
+        Lname:
+        <input type="text" name="lname" required><br>
+
+        Zone:
+        <input type="text" name="zone"><br>
+
+        Ward:
+        <input type="text" name="ward"><br>
+
+        Locality:
+        <input type="text" name="locality"><br>
+
+        Contact No:
+        <input type="text" name="contact_no"><br>
+
+        <input type="submit" value="Add Meter Reader">
+
+    </form>
+
+</body>
+
+</html>

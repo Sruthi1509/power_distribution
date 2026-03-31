@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Add Consumer</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f2f7ff;
+            text-align: center;
+        }
+
+        form {
+            background: white;
+            padding: 25px;
+            width: 300px;
+            margin: auto;
+            border-radius: 10px;
+            box-shadow: 0px 0px 10px #ccc;
+        }
+
+        input {
+            width: 90%;
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button,
+        input[type="submit"] {
+            background-color: #4CAF50;
+            color: white;
+            border: none;
+            padding: 10px;
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        button:hover {
+            background-color: #45a049;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Add Consumer</h2>
+
+    <form method="POST" action="insert_consumer.php">
+
+        Consumer ID:
+        <input type="number" name="consumer_id"><br>
+
+        Fname:
+        <input type="text" name="fname" required><br>
+
+        Mname:
+        <input type="text" name="mname"><br>
+
+        Lname:
+        <input type="text" name="lname" required><br>
+
+        Address:
+        <input type="text" name="address"><br>
+
+        Consumer Type:
+        <input type="text" name="consumer_type"><br>
+
+        Contact:
+        <input type="text" name="contact_no"><br>
+
+        <input type="submit" value="Add Consumer">
+
+    </form>
+
+</body>
+
+</html>

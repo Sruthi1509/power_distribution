@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Bill Details</title>
+
+<style>
+body {
+    font-family: Arial;
+    background-color: #f2f7ff;
+    text-align: center;
+}
+
+table {
+    margin: auto;
+    margin-top: 20px;
+    border-collapse: collapse;
+    background: white;
+    box-shadow: 0px 0px 10px #ccc;
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px;
+}
+
+td {
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+</style>
+</head>
+
+<body>
+    <a href="index.php" style="position: absolute; top: 20px; right: 20px; padding: 10px 15px; background-color: #555; color: white; text-decoration: none; border-radius: 5px; font-weight: bold; box-shadow: 0px 0px 5px #ccc;">⬅ Back to Home</a>
+
+<h2>Electricity Bill Details</h2>
+
+<table>
+<tr>
+<th>Name</th>
+<th>Meter ID</th>
+<th>Units</th>
+<th>Rate</th>
+<th>Fixed Charge</th>
+<th>Total Bill</th>
+</tr>
+
+<tr><td>Rahul B Nair</td><td>101</td><td>250</td><td>6.50</td><td>50.00</td><td>1675.00</td></tr><tr><td>Anita  Das</td><td>102</td><td>250</td><td>8.00</td><td>100.00</td><td>2100.00</td></tr><tr><td>Arjun  Kumar</td><td>103</td><td>180</td><td>6.50</td><td>50.00</td><td>1220.00</td></tr><tr><td>Meera S Joseph</td><td>104</td><td>210</td><td>6.50</td><td>50.00</td><td>1415.00</td></tr><tr><td>Rakesh  Sharma</td><td>105</td><td>300</td><td>8.00</td><td>100.00</td><td>2500.00</td></tr><tr><td>Arun  Kumar</td><td>106</td><td>100</td><td>6.50</td><td>50.00</td><td>700.00</td></tr><tr><td>Sneha Elza David</td><td>107</td><td>300</td><td>6.50</td><td>50.00</td><td>2000.00</td></tr>
+</table>
+
+</body>
+</html>
